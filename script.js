@@ -23,5 +23,6 @@ function handleNoClick() {
 }
 
 function handleYesClick() {
-    window.location.href = "yes_page.html";
+    // Use absolute path to avoid any confusion
+    window.location.href = "./yes_page.html";
 }
